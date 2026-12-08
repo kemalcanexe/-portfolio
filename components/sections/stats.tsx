@@ -10,7 +10,7 @@ const STATS = [
   { value: 3700, decimals: 0, suffix: "+", label: "operator commands", note: "synthetic dataset for MQTT tool calls" },
   { value: 5, decimals: 0, suffix: "", label: "countries", note: "Turkey, Italy, China, Netherlands, South Korea" },
   { value: 3.65, decimals: 2, suffix: "", label: "GPA across a double major", note: "Computer Science and Industrial Engineering" },
-  { value: 8.5, decimals: 1, suffix: "", label: "IELTS overall band", note: "Listening 9.0, Reading 9.0" }
+  { value: 6.0, decimals: 1, suffix: "", label: "TOEFL iBT overall, out of 6", note: "118 of 120, CEFR C2; IELTS 8.5" }
 ];
 
 export function Stats() {

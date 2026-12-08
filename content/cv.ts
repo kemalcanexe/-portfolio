@@ -321,6 +321,13 @@ export const entries: Entry[] = [
     ]
   },
   {
+    id: "toefl",
+    section: "awards",
+    title: "TOEFL iBT 6.0 / 6.0",
+    bullets: ["118 of 120, CEFR C2. Reading 6.0, Listening 6.0, Speaking 6.0, Writing 5.5. November 2026."],
+    links: [{ label: "Score report", href: "/docs/toefl-2026.pdf" }]
+  },
+  {
     id: "ielts",
     section: "awards",
     title: "IELTS 8.5 / 9.0",
